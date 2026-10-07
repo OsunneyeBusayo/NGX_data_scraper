@@ -49,7 +49,7 @@ The NGX reports use different formats across different periods, and some reports
 The cleaner will eventually:
 
 * Remove irrelevant or incorrectly extracted rows
-* Standardize column names and data types
+* Standardize column names and data types to OHCLV(Open, High, Close, Low, Traded Volume)
 * Handle differences between historical report formats
 * Identify and correct missing or malformed values
 * Fill missing market data where it can be reliably inferred
