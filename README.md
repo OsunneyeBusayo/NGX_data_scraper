@@ -15,7 +15,7 @@ The scraper works reliably back to approximately **2019**, after which the site 
 
 ## 2. `check_ngx_dates`
 
-The NGX's older website appears to expose direct URLs to historical daily market reports. These URLs may be unintentionally accessible through the old site.
+The NGX's older website appears to expose direct URLs to historical daily market reports. These URLs may be unintentionally accessible through the old site. Goes back to around 2014 but the further back you go the less reliably it returns data
 
 The reports follow **three different URL patterns**. This script tests dates against each pattern and records which URLs actually lead to valid report files.
 
